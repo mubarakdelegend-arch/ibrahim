@@ -20,7 +20,8 @@ A professional, responsive company website built with HTML, CSS, and JavaScript.
 ## Project Structure
 
 ```
-└── ibrahim/
+└── josiah
+/
     ├── index.html      # Main HTML file
     ├── styles.css      # Styling and responsive design
     ├── script.js       # JavaScript functionality
